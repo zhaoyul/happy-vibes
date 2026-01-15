@@ -1,0 +1,15 @@
+{:lint-as {overtone.live/defsynth clojure.core/def}
+ :config-in-call {overtone.live/defsynth {:ignore [:unresolved-symbol]}}
+ :config-in-ns {happy-vibes.core {:linters {:unresolved-symbol {:level :off}}}
+                happy-vibes.lesson-0 {:linters {:unresolved-symbol {:level :off}}}
+                happy-vibes.lesson-1 {:linters {:unresolved-symbol {:level :off}}}
+                happy-vibes.lesson-2 {:linters {:unresolved-symbol {:level :off}}}
+                happy-vibes.lesson-3 {:linters {:unresolved-symbol {:level :off}}}
+                happy-vibes.lesson-4 {:linters {:unresolved-symbol {:level :off}}}
+                happy-vibes.lesson-5 {:linters {:unresolved-symbol {:level :off}}}
+                happy-vibes.lesson-6 {:linters {:unresolved-symbol {:level :off}}}
+                happy-vibes.lesson-7 {:linters {:unresolved-symbol {:level :off}}}
+                happy-vibes.lesson-8 {:linters {:unresolved-symbol {:level :off}}}
+                happy-vibes.lesson-9 {:linters {:unresolved-symbol {:level :off}}}
+                happy-vibes.lesson-10 {:linters {:unresolved-symbol {:level :off}}}
+                happy-vibes.twinkle {:linters {:unresolved-symbol {:level :off}}}}}
